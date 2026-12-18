@@ -10,7 +10,7 @@
 
 ## Research Interests
 
-Bioinformatician with demonstrated strengths in cross-species single-cell omics and reproducible computational pipelines (*Genome Biology* 2023, 2024; *Briefings in Bioinformatics* 2026), now transitioning to systems neuroscience and brain–computer interface (BCI) research. Future interests include cross-subject generalization of neural decoders, joint analysis of unsupervised behavioral classifiers with high-channel electrophysiology, and computational tools for translational BCI workflows.
+I am interested in how neurodegeneration disrupts the cellular machinery that supports cognition and behavior, and in how that understanding becomes a therapeutic target. I bring cross-species single-cell transcriptomics and reproducible single-cell metabolomics workflows (*Genome Biology* 2023, 2024; *Journal of Food and Drug Analysis* 2026), and want to apply them to cell-type-specific metabolic reprogramming in disease models — both to locate mechanisms worth targeting and to read out how candidate compounds act.
 
 ---
 
@@ -125,21 +125,23 @@ Key contributions:
 
 ## Key Skills
 
-**AI Agents:** Claude Code, GitHub Copilot
-
 **Programming Languages:** R (10+ years), Python (5+ years), Bash (5+ years), Rust
+
+**Machine Learning:** GLM/LDA/SVM classification, clustering, dimensionality reduction, automated cell-type annotation for single-cell data
+
+**Bioinformatics Tools:** NCBI tools, alignment and quantification pipelines, differential expression analysis tools, Cell Ranger, Seurat, and more
+
+**Workflow Management:** Snakemake, Nextflow
 
 **Containerization:** Docker
 
 **Version Control:** Git, GitHub
 
-**Workflow Management:** Snakemake, Nextflow
-
 **Databases:** MariaDB, PostgreSQL
 
-**Bioinformatics Tools:** NCBI tools, alignment and quantification pipelines, differential expression analysis tools, Cell Ranger, Seurat, and more
-
 **Backend:** Express
+
+**AI Agents:** Claude Code, GitHub Copilot
 
 **IoT:** Arduino (LCD, WiFi modules, sensor modules, and automated remote alerts via the internet)
 
