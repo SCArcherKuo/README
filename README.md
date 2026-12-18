@@ -162,6 +162,11 @@ Department of Biochemical Science & Technology, National Taiwan University
 
 ## Teaching & Mentorship Experience
 
+**Invited Workshop Instructor** | 2026/12  
+"AI Agents for Research Workflows" (half-day)  
+Lab of Prof. Jo-Wei Allison Hsieh, Department of Life Sciences, National Cheng Kung University  
+Designed and delivered a hands-on workshop for students on using AI agents to improve research quality, from prompting and verification to agentic coding.
+
 **Teaching Assistant** | 2018 - 2020  
 General Education Statistics Course: "Statistics and Life"
 
