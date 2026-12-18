@@ -10,7 +10,7 @@
 
 ## Research Interests
 
-I am interested in how neurodegeneration disrupts the cellular machinery that supports cognition and behavior, and in how that understanding becomes a therapeutic target. I bring cross-species single-cell transcriptomics and reproducible single-cell metabolomics workflows (*Genome Biology* 2023, 2024; *Journal of Food and Drug Analysis* 2026), and want to apply them to cell-type-specific metabolic reprogramming in disease models — both to locate mechanisms worth targeting and to read out how candidate compounds act.
+I am interested in how neurodegeneration disrupts the cellular machinery that supports cognition and behavior, and how that understanding becomes a therapeutic target. I am a bioinformatician who builds the analysis a question needs, whatever the assay — bulk, long-read, single-cell, spatial or mass spectrometry — with published work in single-cell omics, long-read tooling and metabolomics (*Genome Biology* 2023; *Briefings in Bioinformatics* 2026; *Journal of Food and Drug Analysis* 2026). I want to bring that to disease models, to find mechanisms worth targeting and read out how compounds act.
 
 ---
 
